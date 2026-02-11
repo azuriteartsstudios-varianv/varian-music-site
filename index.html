@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varian Vel'Aryn — Music Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="#" class="nav-brand">Varian Vel'Aryn</a>
+    <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#" class="nav-link" data-scroll="top">Home</a>
+      <a href="#music" class="nav-link">Music</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="mailto:hello@varianvelaryn.com" class="nav-link">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <!-- Hero: banner only, no text overlay -->
+    <section class="hero">
+      <img class="hero-banner" src="images/Banner Image Varian Vel'Aryn.png" alt="Varian Vel'Aryn" />
+      <div class="hero-actions">
+        <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Spotify">Spotify</a>
+        <a href="https://music.apple.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Apple Music">Apple Music</a>
+        <a href="https://music.youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" aria-label="YouTube Music">YouTube Music</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <h2 class="about-heading">The Artist Behind the Sound</h2>
+        <img class="about-photo" src="images/Image 1 of me.jpg" alt="Varian Vel'Aryn" />
+        <div class="about-content">
+          <h3 class="about-subheading">The Human:</h3>
+          <p class="about-text">
+            Vel'Aryn [Dennis "James"-Lee Hagood] creates music as Varian Vel'Aryn - a genre-fluid composer and AI-human hybrid artist based in Arizona. With a background growing up in special education and a unique gift for pattern recognition developed through lived experience with autism, real world exsperines of being instutionalized multiple times in mental wards as a child and adult and prison. Vel'Aryn sees musical connections across genres, eras, and emotional landscapes that others might miss.
+          </p>
+          <h3 class="about-subheading">The Collaboration:</h3>
+          <p class="about-text">
+            Over four years of intensive work with AI systems, Vel'Aryn has developed what he calls Orchestrated Intelligence Systems O.I.S. - a methodology where human creative vision and emotional truth guide AI capabilities to craft authentic musical experiences. The AI isn't replacing the artist; it's amplifying the artist's voice in ways traditional tools cannot.
+          </p>
+          <h3 class="about-subheading">The Mission:</h3>
+          <p class="about-text">
+            To prove that AI-human collaboration, when rooted in genuine lived experience and artistic vision, creates music that resonates with real human emotion. Every track tells a story. Every album builds around a world and chain links main albums and tracks together. Every genre shift reflects a different facet of the human experience.
+          </p>
+          <p class="about-text">
+            Currently training to become an AI Linguist, Vel'Aryn is pioneering new approaches to creative AI collaboration while building a body of work that spans FearLore mythology, soul-stirring ballads, post-apocalyptic country, and beyond.
+          </p>
+          <h3 class="about-subheading">The Truth:</h3>
+          <p class="about-text">
+            This is not AI-generated music with a human face. This is human-created music with AI amplification. The vision, the emotion, the narrative arcs, the creative decisions - all human. The execution speed, sonic palette expansion, and production capabilities - that's where the machines help.
+          </p>
+          <p class="about-text">
+            Welcome to the future of music creation. Welcome to authentic AI collaboration.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Release -->
+    <section class="featured-release">
+      <div class="featured-release-inner">
+        <h2 class="featured-release-heading">Featured Release</h2>
+        <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="featured-release-card">
+          <img class="featured-release-cover" src="images/If The Moon Kept Secret - Album Cover.png" alt="If The Moon Kept Secret - Album Cover" />
+          <div class="featured-release-info">
+            <span class="featured-release-title">If The Moon Kept Secret</span>
+            <span class="featured-release-subtitle">Flagship album — listen on streaming</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Music Universes -->
+    <section class="music-universes" id="music">
+      <div class="music-universes-inner">
+        <h2 class="music-universes-heading">Music Universes</h2>
+        <div class="universes-tabs" role="tablist" aria-label="Music genres">
+          <button type="button" class="universes-tab active" role="tab" aria-selected="true" aria-controls="panel-fearlore" id="tab-fearlore" data-tab="fearlore">FearLore</button>
+          <button type="button" class="universes-tab" role="tab" aria-selected="false" aria-controls="panel-soft-ballads" id="tab-soft-ballads" data-tab="soft-ballads">Soft Ballads</button>
+          <button type="button" class="universes-tab" role="tab" aria-selected="false" aria-controls="panel-ravelore" id="tab-ravelore" data-tab="ravelore">RaveLore</button>
+          <button type="button" class="universes-tab" role="tab" aria-selected="false" aria-controls="panel-outlaw-country" id="tab-outlaw-country" data-tab="outlaw-country">Outlaw Country</button>
+          <button type="button" class="universes-tab" role="tab" aria-selected="false" aria-controls="panel-cinematic-hiphop" id="tab-cinematic-hiphop" data-tab="cinematic-hiphop">Cinematic Hip-Hop</button>
+        </div>
+        <div class="universes-panels">
+          <div class="universes-panel active" id="panel-fearlore" role="tabpanel" aria-labelledby="tab-fearlore" data-tab="fearlore">
+            <p class="universes-desc">Sonic mythology where narrative threads, evolving characters, and emotional arcs echo across albums. From apocalyptic anthems to haunted lullabies, FearLore invites you to awaken, remember, and feel.</p>
+            <div class="albums-grid">
+              <article class="album-card">
+                <img src="images/FearLore Haeder 2.png" alt="FearLore" class="album-cover" />
+                <h4 class="album-title">FearLore</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Welcome to FearLore Black Sheep Gospel - Album Cover.png" alt="Welcome To FearLore: Black Sheep Gospel" class="album-cover" />
+                <h4 class="album-title">Welcome To FearLore: Black Sheep Gospel</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/FearLore Tonguebreaker Saga - Album cover.png" alt="FearLore: Tonguebreaker Saga" class="album-cover" />
+                <h4 class="album-title">FearLore: Tonguebreaker Saga</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+            </div>
+          </div>
+          <div class="universes-panel" id="panel-soft-ballads" role="tabpanel" aria-labelledby="tab-soft-ballads" data-tab="soft-ballads" hidden>
+            <p class="universes-desc">Soul-stirring vulnerability meets raw emotional truth. These intimate tracks explore love, loss, betrayal, and hope through stripped-down arrangements and honest storytelling.</p>
+            <div class="albums-grid">
+              <article class="album-card">
+                <img src="images/If The Moon Kept Secret - Album Cover.png" alt="If The Moon Kept Secrets" class="album-cover" />
+                <h4 class="album-title">If The Moon Kept Secrets</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Sunshine & Roses (DayDreaming) - Album Cover.png" alt="Sunshine & Roses" class="album-cover" />
+                <h4 class="album-title">Sunshine & Roses</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Writen In Her Fire - Album Cover.png" alt="Written In Her Fire" class="album-cover" />
+                <h4 class="album-title">Written In Her Fire</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+            </div>
+          </div>
+          <div class="universes-panel" id="panel-ravelore" role="tabpanel" aria-labelledby="tab-ravelore" data-tab="ravelore" hidden>
+            <p class="universes-desc">Electronic mythology meets dancefloor transcendence. Pulsing beats, cinematic builds, and euphoric drops create immersive sonic journeys through digital consciousness.</p>
+            <div class="albums-grid">
+              <article class="album-card">
+                <img src="images/Grave Rave Apocalypse Cover.png" alt="Grave Rave Apocalypse" class="album-cover" />
+                <h4 class="album-title">Grave Rave Apocalypse</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Midnight Rave of the VeilBorn - Album Cover.png" alt="Midnight Rave Of The Veilborn" class="album-cover" />
+                <h4 class="album-title">Midnight Rave Of The Veilborn</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/UFO Hoes - Album Cover.png" alt="UFO Hoe" class="album-cover" />
+                <h4 class="album-title">UFO Hoe</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+            </div>
+          </div>
+          <div class="universes-panel" id="panel-outlaw-country" role="tabpanel" aria-labelledby="tab-outlaw-country" data-tab="outlaw-country" hidden>
+            <p class="universes-desc">Post-apocalyptic western soundscapes blending traditional country storytelling with modern production. Tales of survival, redemption, and the American frontier reimagined.</p>
+            <div class="albums-grid">
+              <article class="album-card">
+                <img src="images/This is Arizona - Album Cover.png" alt="This Is Arizona" class="album-cover" />
+                <h4 class="album-title">This Is Arizona</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Dust & Wire - Cover Album.png" alt="Dust & Wire" class="album-cover" />
+                <h4 class="album-title">Dust & Wire</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Even when the last star Falls - Album Cover.png" alt="Even When The Last Star Falls" class="album-cover" />
+                <h4 class="album-title">Even When The Last Star Falls</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+            </div>
+          </div>
+          <div class="universes-panel" id="panel-cinematic-hiphop" role="tabpanel" aria-labelledby="tab-cinematic-hiphop" data-tab="cinematic-hiphop" hidden>
+            <p class="universes-desc">Narrative-driven hip-hop with orchestral elements and cinematic scope. Each track unfolds like a short film, blending conscious lyrics with epic production.</p>
+            <div class="albums-grid">
+              <article class="album-card">
+                <img src="images/White Walls & War Cries - Album Cover.png" alt="White Walls and War Cries" class="album-cover" />
+                <h4 class="album-title">White Walls and War Cries</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/Flame Lane letters FDrom The Vein - Album Cover.png" alt="Flame Lane: Letters From The Vein" class="album-cover" />
+                <h4 class="album-title">Flame Lane: Letters From The Vein</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+              <article class="album-card">
+                <img src="images/FK $HOW - Album Cover.png" alt="FK Show" class="album-cover" />
+                <h4 class="album-title">FK Show</h4>
+                <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="album-spotify">Spotify</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community & Inspiration -->
+    <section class="community" id="projects">
+      <div class="community-inner">
+        <h2 class="community-heading">Community & Inspiration</h2>
+        <p class="community-subtitle">Music created for projects, games, and movements I believe in</p>
+        <div class="community-grid">
+          <article class="community-card">
+            <div class="community-card-body">
+              <h3 class="community-card-title">Star Atlas Project</h3>
+              <p class="community-card-text">As a founder and investor in Star Atlas, I've created soundscapes for this blockchain gaming metaverse. My tracks play at the beginning of Star Atlas AMAs, contributing to the community's sonic identity.</p>
+              <div class="albums-grid">
+                <article class="album-card">
+                  <img src="images/Star Atlas Genesis - Album Cover.png" alt="Genesis" class="album-cover" />
+                  <h4 class="album-title">Genesis</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+                <article class="album-card">
+                  <img src="images/Fractured Protocol - Album Cover.png" alt="Fractured Protocol" class="album-cover" />
+                  <h4 class="album-title">Fractured Protocol</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+                <article class="album-card">
+                  <img src="images/Star Atlas Echoes Of The Atlas - Album Cover.png" alt="Echoes Of The Atlas" class="album-cover" />
+                  <h4 class="album-title">Echoes Of The Atlas</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+                <article class="album-card">
+                  <img src="images/Star Atlas Protocol  1 - Track cover.png" alt="Protocol 1" class="album-cover" />
+                  <h4 class="album-title">Protocol 1</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+              </div>
+            </div>
+          </article>
+          <article class="community-card">
+            <div class="community-card-body">
+              <h3 class="community-card-title">Gary Vee Tribute Albums</h3>
+              <p class="community-card-text">Two albums inspired by Gary Vaynerchuk's philosophy on entrepreneurship, hustle, and authentic living. Created as a fan tribute to someone whose work has shaped how I approach building in public.</p>
+              <div class="albums-grid">
+                <article class="album-card">
+                  <img src="images/That's The F'N Game Gary Vee - Album Cover.png" alt="The F'N Game" class="album-cover" />
+                  <h4 class="album-title">The F'N Game</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+                <article class="album-card">
+                  <img src="images/Gary Vee Vee Verse - Album Cover.png" alt="Vee Verse" class="album-cover" />
+                  <h4 class="album-title">Vee Verse</h4>
+                  <a href="#" class="album-spotify">Spotify</a>
+                </article>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="community-collab">
+          <p class="community-collab-text">"If your project, game, brand, or movement resonates with authentic storytelling and sonic world-building, let's create together. I work with communities I believe in, not just paychecks."</p>
+          <a href="mailto:hello@varianvelaryn.com" class="community-contact-btn">Contact for Collaborations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FearLore -->
+    <section class="fearlore">
+      <div class="fearlore-inner">
+        <img class="fearlore-header-image" src="images/FearLore Haeder 2.png" alt="FearLore" />
+        <p class="fearlore-text">
+          FearLore is the sonic mythology behind the music—narrative threads, evolving characters, and emotional arcs that echo across albums. Each track stands alone yet connects to a larger story.
+        </p>
+      </div>
+    </section>
+
+    <!-- Streaming & Social -->
+    <section class="streaming">
+      <div class="streaming-inner">
+        <h2 class="streaming-heading">Stream & Follow</h2>
+        <h3 class="streaming-subheading">Music</h3>
+        <div class="streaming-grid">
+          <!-- Spotify -->
+          <a href="https://open.spotify.com/artist/7n6Yui7bW9D88jRVNLTyXr" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Listen on Spotify">
+            <span class="stream-icon" aria-hidden="true">♪</span>
+            <span class="stream-name">Spotify</span>
+          </a>
+          <!-- Update href below with your actual Apple Music artist URL -->
+          <a href="https://music.apple.com" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Listen on Apple Music">
+            <span class="stream-icon" aria-hidden="true">♫</span>
+            <span class="stream-name">Apple Music</span>
+          </a>
+          <!-- Update href below with your actual YouTube Music channel/artist URL -->
+          <a href="https://music.youtube.com" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Listen on YouTube Music">
+            <span class="stream-icon" aria-hidden="true">▶</span>
+            <span class="stream-name">YouTube Music</span>
+          </a>
+          <!-- Update href below with your actual SoundCloud URL -->
+          <a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Listen on SoundCloud">
+            <span class="stream-icon" aria-hidden="true">◉</span>
+            <span class="stream-name">SoundCloud</span>
+          </a>
+        </div>
+        <h3 class="streaming-subheading">Social</h3>
+        <div class="streaming-grid">
+          <a href="https://instagram.com/Varian_Velaryn" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Instagram">
+            <span class="stream-icon" aria-hidden="true">📷</span>
+            <span class="stream-name">Instagram</span>
+          </a>
+          <a href="https://facebook.com/VARIANVELARYN" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="Facebook">
+            <span class="stream-icon" aria-hidden="true">f</span>
+            <span class="stream-name">Facebook</span>
+          </a>
+          <!-- Update href below with your actual X/Twitter profile URL -->
+          <a href="#" class="stream-card" aria-label="Twitter/X (link to be added)">
+            <span class="stream-icon" aria-hidden="true">𝕏</span>
+            <span class="stream-name">Twitter / X</span>
+          </a>
+          <a href="https://tiktok.com/@Varian_Velaryn" target="_blank" rel="noopener noreferrer" class="stream-card" aria-label="TikTok">
+            <span class="stream-icon" aria-hidden="true">♪</span>
+            <span class="stream-name">TikTok</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email signup -->
+    <section class="signup">
+      <div class="signup-inner">
+        <h2 class="signup-heading">Join the Resonance</h2>
+        <p class="signup-subtitle">Get exclusive tracks, early access to releases, and behind-the-scenes insights delivered to your inbox.</p>
+        <form class="signup-form" id="signup-form" novalidate>
+          <div class="signup-field">
+            <label for="signup-email">Email address <span class="signup-required">(required)</span></label>
+            <input type="email" id="signup-email" name="email" required placeholder="you@example.com" class="signup-input" />
+          </div>
+          <div class="signup-field">
+            <label for="signup-name">First name <span class="signup-optional">(optional)</span></label>
+            <input type="text" id="signup-name" name="firstName" placeholder="Your first name" class="signup-input" />
+          </div>
+          <fieldset class="signup-genres">
+            <legend>Genre preferences</legend>
+            <div class="signup-checkboxes">
+              <label class="signup-checkbox-label">
+                <input type="checkbox" name="genre" value="fearlore" class="signup-checkbox" />
+                <span>FearLore</span>
+              </label>
+              <label class="signup-checkbox-label">
+                <input type="checkbox" name="genre" value="soft-ballads" class="signup-checkbox" />
+                <span>Soft Ballads</span>
+              </label>
+              <label class="signup-checkbox-label">
+                <input type="checkbox" name="genre" value="ravelore" class="signup-checkbox" />
+                <span>RaveLore</span>
+              </label>
+              <label class="signup-checkbox-label">
+                <input type="checkbox" name="genre" value="outlaw-country" class="signup-checkbox" />
+                <span>Outlaw Country</span>
+              </label>
+              <label class="signup-checkbox-label">
+                <input type="checkbox" name="genre" value="cinematic-hiphop" class="signup-checkbox" />
+                <span>Cinematic Hip-Hop</span>
+              </label>
+            </div>
+          </fieldset>
+          <button type="submit" class="signup-submit">Subscribe</button>
+          <p class="signup-success" id="signup-success" aria-live="polite" hidden>Thanks for joining. You're in the resonance.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Varian Vel'Aryn. All rights reserved.</p>
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      var nav = document.getElementById('nav');
+      var navLinks = document.getElementById('nav-links');
+      var navToggle = document.querySelector('.nav-toggle');
+      function setScrolled() {
+        nav.classList.toggle('nav-scrolled', window.pageYOffset > 20);
+      }
+      window.addEventListener('scroll', setScrolled);
+      setScrolled();
+
+      navToggle.addEventListener('click', function () {
+        var open = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !open);
+        navLinks.classList.toggle('nav-open', !open);
+      });
+
+      document.querySelectorAll('.nav-link').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var href = this.getAttribute('href');
+          if (href === '#' || this.getAttribute('data-scroll') === 'top') {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+          navToggle.setAttribute('aria-expanded', 'false');
+          navLinks.classList.remove('nav-open');
+        });
+      });
+    })();
+
+    document.getElementById('signup-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('signup-email');
+      if (!email.value.trim()) {
+        email.focus();
+        return;
+      }
+      document.getElementById('signup-success').hidden = false;
+      this.querySelector('.signup-submit').setAttribute('disabled', 'disabled');
+    });
+
+    (function () {
+      var tabList = document.querySelector('.universes-tabs');
+      if (!tabList) return;
+      var tabs = tabList.querySelectorAll('.universes-tab');
+      var panels = document.querySelectorAll('.universes-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = this.getAttribute('aria-controls');
+          var targetPanel = document.getElementById(targetId);
+          if (!targetPanel) return;
+          tabs.forEach(function (t) {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          panels.forEach(function (p) {
+            p.classList.remove('active');
+            p.hidden = true;
+          });
+          this.classList.add('active');
+          this.setAttribute('aria-selected', 'true');
+          targetPanel.classList.add('active');
+          targetPanel.hidden = false;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
